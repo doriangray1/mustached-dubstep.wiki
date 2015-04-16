@@ -1,1 +1,3 @@
-Welcome to the mustached-dubstep wiki!
+# Welcome to the mustached-dubstep wiki!
+    i = code();
+
